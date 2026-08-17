@@ -1,0 +1,6 @@
+{
+  "name": "International Chat",
+  "description": "International WhatsApp-like instant messaging app with country codes, live chats, voice & video calls, status updates, and multi-language support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
